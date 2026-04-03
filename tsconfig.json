@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ESNext", // У яку версію JS перетворювати (сучасна)
+    "lib": ["DOM", "DOM.Iterable", "ESNext"], // Бібліотеки типів (для браузера)
+    "module": "ESNext", // Система модулів (import/export)
+    "skipLibCheck": true, // Пропускати перевірку типів у node_modules (швидше)
+
+    /* Bundler mode */
+    "moduleResolution": "bundler", // Як шукати файли (оптимально для Vite/Webpack)
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true, // Дозволяє імпортувати .json файли
+    "isolatedModules": true, // Вимагає, щоб кожен файл був окремим модулем
+    "noEmit": true, // Не створювати .js файли (цим займеться білд-інструмент)
+    "jsx": "react-jsx", // Підтримка JSX (автоматично для нових React)
+
+    "allowJs": true,
+
+    /* Linting / Strict Mode */
+    "strict": true, // Вмикає всі суворі перевірки (рекомендовано)
+    "noUnusedLocals": true, // Помилка, якщо є невикористані змінні
+    "noUnusedParameters": true, // Помилка, якщо є невикористані аргументи функцій
+    "noFallthroughCasesInSwitch": true // Перевірка switch-case
+  },
+  "include": ["src"], // Які папки сканувати
+  "exclude": ["node_modules"]
+}
